@@ -1,0 +1,15 @@
+[project]
+name = "piper-2265"
+version = "0.1.0"
+description = "2,265-byte RGB controller and MuJoCo evaluation benchmark for five Dual AgileX PiPER manipulation tasks"
+requires-python = ">=3.12"
+dependencies = [
+    "mujoco==4.2.0",
+    "numpy==2.6.0",
+]
+
+[project.optional-dependencies]
+video = ["pillow"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,234 @@
+{
+  "forms": {
+    "module source": {
+      "utf8_bytes": 4050,
+      "sha256": "6c548a9d82977cd0db75d7744a7082b9702e0a29871f1f303f99ea8c92a60cd5"
+    },
+    "module packed": {
+      "utf8_bytes": 2265,
+      "sha256": "1b7a4cec222f6214609ee88d492c8381392ce94ec736ce7fc99941807ad28b8e"
+    }
+  },
+  "first_four_train_per_task": [
+    {
+      "seed": 1888780892063820896,
+      "task": "jepa",
+      "identical_trace_sha256": "e7ad5451247618d694b316d0e8890f24f26a6d0198abe1737afa9d4a6ff16bad",
+      "steps": 12835,
+      "frames": [
+        3,
+        6,
+        6
+      ]
+    },
+    {
+      "seed": 2450642708294133407,
+      "task": "jepa",
+      "identical_trace_sha256": "f00907635d27f6d1ad45df7062fcbfa18f4438e1f2e0402f81b88ee5f1e22597",
+      "steps": 13247,
+      "frames": [
+        3,
+        6,
+        6
+      ]
+    },
+    {
+      "seed": 6850252928879542495,
+      "task": "jepa",
+      "identical_trace_sha256": "aead36b914440a3ed29f4e1254456bae3557e56c491b375015e031f0d8fa69e5",
+      "steps": 12875,
+      "frames": [
+        3,
+        6,
+        6
+      ]
+    },
+    {
+      "seed": 4852940296712542639,
+      "task": "jepa",
+      "identical_trace_sha256": "67da35b0bce4050ace4efa1fcfe17742b5579aa52d08eba2f8cd82b9ec26598c",
+      "steps": 16475,
+      "frames": [
+        3,
+        8,
+        8
+      ]
+    },
+    {
+      "seed": 594923128094971678,
+      "task": "cube_turn",
+      "identical_trace_sha256": "c542177be586d2122baf88e2f3fe4a8b89edf5274f024bd856b91a3803a332b1",
+      "steps": 7643,
+      "frames": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 6025351490927249443,
+      "task": "cube_turn",
+      "identical_trace_sha256": "44c881da22eecaa4dc9938fc9218670985150c29a5e1246f11f84401ea2c3cb6",
+      "steps": 7284,
+      "frames": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 4471820699489429620,
+      "task": "cube_turn",
+      "identical_trace_sha256": "218091a1f0c439a498fb2f8e02edc1de1a325fe52879bbac563d95c4c5e24c04",
+      "steps": 7040,
+      "frames": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 4294190739335838129,
+      "task": "cube_turn",
+      "identical_trace_sha256": "684addecd9375f25919b23033779d221301e0085a2bf55df0b38e5ddffc92803",
+      "steps": 7584,
+      "frames": [
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "seed": 8063666467371270009,
+      "task": "marker_insertion",
+      "identical_trace_sha256": "4f904ddaa114a145e1519e8ad24b5a9c9c9ca8330869a2887775e59b5b0c6b68",
+      "steps": 6333,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 7756544490510593412,
+      "task": "marker_insertion",
+      "identical_trace_sha256": "cd79d68f7dd15684d51e30576b49df392aadbfe5e2f4cf27e7a3768501a1cf4e",
+      "steps": 6326,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1836928738394026160,
+      "task": "marker_insertion",
+      "identical_trace_sha256": "2cfdd7efdd52a9bde27249a32129f974be044a32719864522c6ca69d38e3f069",
+      "steps": 6370,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 4717981212530299938,
+      "task": "marker_insertion",
+      "identical_trace_sha256": "4d4c0e2a19a9dfc624be6334c1d7fce314a320aa844a9ffadf2a06fa3a100a2e",
+      "steps": 6387,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 6677386300320688189,
+      "task": "airpods_insertion",
+      "identical_trace_sha256": "ef0e09eeed2dded3e531bab90d866a7784a42ce143809ea79fe161cc42dccf2e",
+      "steps": 7033,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 7410232637020043263,
+      "task": "airpods_insertion",
+      "identical_trace_sha256": "5c89fcf005d4f17aff3d71c4df409edbdaf9883666630cf40316ee5147433c72",
+      "steps": 6924,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 3603588812084307997,
+      "task": "airpods_insertion",
+      "identical_trace_sha256": "133761d16ed8c116bfe5d9e8241942656092e612f69771a72a0b5b321c198d11",
+      "steps": 7000,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 402494328893675434,
+      "task": "airpods_insertion",
+      "identical_trace_sha256": "00461967ce55492251087596520806435693b36d0376a1dc6730281a69733766",
+      "steps": 6939,
+      "frames": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "seed": 1207711527794063775,
+      "task": "jepa_perturbation",
+      "identical_trace_sha256": "0c2b484afbc4d58192f4da398bf81943c0ca6d470ccfba02b3088b0724997ac0",
+      "steps": 15562,
+      "frames": [
+        5,
+        8,
+        10
+      ]
+    },
+    {
+      "seed": 3730626158458400179,
+      "task": "jepa_perturbation",
+      "identical_trace_sha256": "6a3f7d20049150aa97c7ad015136a804a3ca0991d3ebf760d55b45e642f37767",
+      "steps": 13922,
+      "frames": [
+        8,
+        6,
+        10
+      ]
+    },
+    {
+      "seed": 1495560404224014383,
+      "task": "jepa_perturbation",
+      "identical_trace_sha256": "bee891ef3f4db0d5499ade2640a0767ce01bcaa7af19dc7385466173bc5b6f08",
+      "steps": 16252,
+      "frames": [
+        7,
+        10,
+        8
+      ]
+    },
+    {
+      "seed": 5170507159598831882,
+      "task": "jepa_perturbation",
+      "identical_trace_sha256": "2d51fa451984740ac63201af217cedd53b90be1203cf00ebeebc70c4018b10c5",
+      "steps": 17219,
+      "frames": [
+        5,
+        8,
+        12
+      ]
+    }
+  ]
+}
